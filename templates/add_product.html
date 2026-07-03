@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<div class="form-container">
+    <h2>Add Product</h2>
+    <form action="/add-product" method="post">
+        <input type="text" name="name" placeholder="Product Name" required>
+        <textarea name="description" id="" placeholder="Product Description" required></textarea>
+        <input type="number" name="price" placeholder="Price" required>
+        <button type="submit">Add Product</button>
+    </form>
+</div>
+{% endblock %}

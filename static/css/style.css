@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+nav{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    background-color: #222;
+    color: #fff;
+    padding: 20px 60px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+}
+nav ul li{
+    margin-left: 20px;
+}
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+}
+.hero{
+    text-align: center;
+    padding: 100px 20px;
+    height: 100vh;  
+}
+.hero h1{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.hero p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.hero .btn{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #222;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+}
+footer{
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+.products{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding: 50px;
+}
+.card{
+    width:250px;
+    padding: 20px;
+    border:1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0  4px 10px rgba(0,0,0,0.1);
+}
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.card button{
+    margin-top:10px;
+    padding:10px 20px;
+    background-color:#222;
+    color:#fff;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+.form-container{
+    width: 400px;
+    margin: 50px auto;
+}
+.form-container input,
+.form-container textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+.form-container button{
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.card a{
+    text-decoration:none;
+}
+html,body{
+    height:100%;
+    margin:0;
+}
+body{
+    display:flex;
+    flex-direction:column;
+    min-height: 100vh;
+}
+footer{
+    margin-top:auto;
+}

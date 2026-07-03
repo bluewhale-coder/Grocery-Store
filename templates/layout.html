@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopVerse</title>
+
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="logo">ShopVerse</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Cart</a></li>
+        <li><a href="/login">Login</a></li>
+        <li><a href="/add-product">Add Product</a></li>
+        <li><a href="/register">Register</a></li>
+      </ul>
+    </nav>
+    {% block content %} {% endblock %}
+    <footer>
+      <p>&copy; 2026 ShopVerse | All rights reserved.</p>
+    </footer>
+  </body>
+</html>

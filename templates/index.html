@@ -1,0 +1,42 @@
+{% extends "layout.html" %} {% block content %}
+<section class="hero">
+  <h1>Welcome to ShopVerse</h1>
+  <p>Your one-stop shop for all your needs!</p>
+  <a href="#" class="btn">Shop Now</a>
+</section>
+<section class="products">
+    {% for product in products %}
+    <div class="card">
+        <h3>{{ product[1] }}</h3>
+        <h3>{{ product[2] }}</h3>
+        <p>${{ product[3] }}</p>
+        <button class="btn">Add to Cart</button>
+        <br><br>
+        <a href="/delete-product/{{ product[0] }}">
+            <button>Delete</button>
+        </a>
+        <a href="/edit-product/{{ product[0] }}">
+            <button>Edit</button>
+        </a>
+    </div>
+    {% endfor %}    
+    <!-- <div class="card">
+        <img src="static\images\r33cud1576791081.jpg" alt="Product 1" />
+        <h3>Wireless Mouse</h3>
+        <p>$29.99</p>
+        <button class="btn">Add to Cart</button>
+    </div>
+    <div class="card">
+        <img src="static\images\sjfgbc1779647169.jpg" alt="Product 1" />
+        <h3>Wireless Mouse</h3>
+        <p>$29.99</p>
+        <button class="btn">Add to Cart</button>
+    </div>
+    <div class="card">
+        <img src="static\images\sr7chd1780264758.jpg" alt="Product 1" />
+        <h3>Wireless Mouse</h3>
+        <p>$29.99</p>
+        <button class="btn">Add to Cart</button>
+    </div> -->
+</section>    
+{% endblock %}
